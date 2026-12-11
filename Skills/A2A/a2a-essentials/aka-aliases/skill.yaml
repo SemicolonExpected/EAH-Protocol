@@ -1,0 +1,7 @@
+name: aka_aliases
+title: AKA Aliases
+description: Running manifests of the user's agents and people and their aliases (canonical name, aliases, private or public, who shares a nickname), plus how to resolve a name and which name to use where. Use when the user names or renames a being, refers to one by a name that needs resolving, or before addressing or mentioning a being in a shared context. Other skills (Cross Agent Email Protocol, Agent Chat) look up public aliases here.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

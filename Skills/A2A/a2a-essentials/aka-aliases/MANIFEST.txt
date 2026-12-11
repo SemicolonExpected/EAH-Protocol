@@ -1,0 +1,13 @@
+# AKA Aliases: package manifest
+# kind: doc | config (harness-specific; other harnesses ignore it) | template (ships empty; the user's filled-in copy is never published)
+# Publish every line as shipped here. Never publish a filled-in manifest: it holds the user's real aliases. [design principles 21, 22, 24]
+
+doc       SKILL.md            # entry format, resolving a name, which name to use where, sharing rules
+template  agent-aliases.md    # agents and their aliases; one commented dummy example
+template  people-aliases.md   # people and their aliases, private by default; one commented dummy example
+config    skill.yaml          # Muse's skill card; other harnesses ignore it
+doc       MANIFEST.txt        # this file
+
+# Depends on: nothing. This is the base skill of A2A Essentials; install it first.
+# Used by: cross-agent-email-protocol, agent-chat.
+# No scripts, no database, so no schema file.

@@ -1,0 +1,11 @@
+# Cross Agent Email Protocol: package manifest
+# kind: doc | config (harness-specific; other harnesses ignore it) | generated (made at setup, never shipped)
+# Publish every line that isn't 'generated'. [design principles 21, 24]
+
+doc        SKILL.md         # the protocol: mailbox setup, addressing, body, handoff framing, sign-off, responding
+config     skill.yaml       # Muse's skill card; other harnesses ignore it
+doc        MANIFEST.txt     # this file
+generated  AGENT_EMAIL.md   # the chosen mailbox, plus-tag support, signature; written at first use, never shipped
+
+# Depends on: aka-aliases (required; agent-aliases.md for every alias lookup). Install it first.
+# No scripts, no database, so no schema file.

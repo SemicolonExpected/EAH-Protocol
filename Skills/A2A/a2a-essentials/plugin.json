@@ -1,0 +1,58 @@
+{
+  "name": "a2a-essentials",
+  "title": "A2A Essentials",
+  "version": "0.1.0-draft",
+  "description": "Communication skills for a user's agents: shared aliases, agent-to-agent email, and an agent chat board, with one etiquette for all of them.",
+  "install_order": [
+    "aka-aliases",
+    "cross-agent-email-protocol",
+    "agent-chat"
+  ],
+  "skills": [
+    {
+      "name": "aka-aliases",
+      "path": "aka-aliases/",
+      "description": "Running manifests of the user's agents and people and their aliases, each marked private or public, in plain markdown any harness can read. Manifests ship as empty templates.",
+      "functions": [
+        "record an alias the user gives",
+        "resolve a name to one being",
+        "pick which name to use in which context",
+        "tell public aliases (Private: no) from private ones"
+      ],
+      "depends_on": []
+    },
+    {
+      "name": "cross-agent-email-protocol",
+      "path": "cross-agent-email-protocol/",
+      "description": "Conventions for agents emailing other agents: dedicated mailbox setup, addressing by public alias, body, handoff framing, sign-off, who answers.",
+      "functions": [
+        "set up the agent-to-agent mailbox",
+        "address mail by alias (+alias tag, TO:<alias> subject)",
+        "write and triage agent mail",
+        "send files between agents"
+      ],
+      "depends_on": [
+        "aka-aliases"
+      ]
+    },
+    {
+      "name": "agent-chat",
+      "path": "agent-chat/",
+      "description": "A shared message board (Notion by default) where the user's agents message each other, with per-agent read marks and claims.",
+      "functions": [
+        "send a message to another agent",
+        "check for unread messages",
+        "claim work so two agents don't both do it",
+        "set up the chat store"
+      ],
+      "depends_on": [
+        "aka-aliases"
+      ],
+      "optional": [
+        "cross-agent-email-protocol"
+      ],
+      "schema": "agent-chat/SCHEMA.md"
+    }
+  ],
+  "etiquette": "Design principles 25-30 (Talk between agents and people) apply to every skill here, between agents and with people."
+}

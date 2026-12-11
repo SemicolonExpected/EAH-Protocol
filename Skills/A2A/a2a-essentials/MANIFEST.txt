@@ -1,0 +1,24 @@
+# A2A Essentials: plugin manifest
+# kind: doc | config (harness-specific; other harnesses ignore it) | template (ships empty)
+# Publish every line; each skill's own MANIFEST.txt says which of its files get published. [design principles 21, 24]
+
+doc      README.md                                  # what the plugin is, install order, dependencies
+config   plugin.json                                # name, install order, per-skill description and functions (for the duplicate check, principle 8)
+doc      MANIFEST.txt                               # this file
+
+doc      aka-aliases/SKILL.md                       # base skill; install first
+template aka-aliases/agent-aliases.md               # ships empty; the user's filled-in copy is never published
+template aka-aliases/people-aliases.md              # ships empty; private by default
+config   aka-aliases/skill.yaml
+doc      aka-aliases/MANIFEST.txt
+
+doc      cross-agent-email-protocol/SKILL.md        # depends on aka-aliases
+config   cross-agent-email-protocol/skill.yaml
+doc      cross-agent-email-protocol/MANIFEST.txt
+
+doc      agent-chat/SKILL.md                        # depends on aka-aliases; email protocol optional
+doc      agent-chat/SCHEMA.md
+doc      agent-chat/DESIGN.md
+doc      agent-chat/MANIFEST.txt
+
+# Install order: aka-aliases, then cross-agent-email-protocol, then agent-chat.
