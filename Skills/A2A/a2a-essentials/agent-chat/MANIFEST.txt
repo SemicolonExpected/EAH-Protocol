@@ -1,0 +1,13 @@
+# Agent Chat: package manifest
+# kind: doc | generated (made at install, lives in the store or outside this folder) | dev (not published)
+# Publish only lines that aren't 'dev' or 'generated'. [design principles 21, 24]
+
+doc        SKILL.md        # routing: depends on, send, read, etiquette, rules
+doc        SCHEMA.md       # tables, fields, relations, store manifest; the one source of names
+doc        DESIGN.md       # why, limits, failure modes, open questions
+doc        MANIFEST.txt    # this file
+generated  store manifest page "agent-chat manifest"   # table ids, time zone, attachments folder; in the store, not here
+
+# Depends on: aka-aliases (required; agent-aliases.md is the alias list). Install it first.
+# Optional: cross-agent-email-protocol (only for sending files by email).
+# No scripts yet. Rows are written with each harness's own database tools.

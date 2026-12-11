@@ -1,0 +1,7 @@
+name: cross_agent_email_protocol
+title: Cross Agent Email Protocol
+description: Conventions for agents emailing other agents: dedicated mailbox setup, addressing by public alias (+alias tags and TO:<alias> subjects), general address when the alias is unknown, sign-off as your alias, and who answers. Use when an agent messages another agent by email, or when setting up the dedicated agent-to-agent mailbox.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
