@@ -1,0 +1,1 @@
+# General Etiquette Regardless if Conversational Partner is Human or Bot
